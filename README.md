@@ -21,6 +21,9 @@
 <a href="https://github.com/arrathikan?tab=repositories">
 <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
 </a>
+<a href="mailto:aravinthanarrathikan@gmail.com">
+<img src="https://img.shields.io/badge/Email-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 </p>
 
 <p>
@@ -59,7 +62,7 @@ My work focuses on building end-to-end AI systems, from data processing and mode
 - ☁️ Cloud Computing, MLOps and LLMOps
 - 🚀 Building practical AI-powered applications
 
-**Currently open to AI/ML Engineering opportunities.**
+**Currently open to AI/ML Engineering internship opportunities.**
 
 </td>
 <td width="35%" align="center" valign="middle">
@@ -269,7 +272,7 @@ An intelligent document research assistant designed to provide evidence-grounded
 - BM25 keyword retrieval
 - Reciprocal Rank Fusion
 - RAGAS evaluation
-- Document previews and evidence citations
+- Document previews and citations
 
 **Technology Stack**
 
@@ -335,7 +338,7 @@ An intelligent hardware system designed to recognize vegetables and automate the
 
 **Technology Stack**
 
-`Python` `OpenCV` `Computer Vision` `Raspberry Pi` `Sensors` `Embedded Systems`
+`Python` `OpenCV` `Computer Vision` `Raspberry Pi` `HX711` `Sensors` `Embedded Systems`
 
 </td>
 
@@ -539,7 +542,7 @@ A conversational AI project exploring intelligent voice interaction, personal kn
 
 ---
 
-<!-- ==================== TECH STACK ==================== -->
+<!-- ==================== TECHNICAL SKILLS ==================== -->
 
 <h2 align="center">⚡ Technical Skills & Technologies</h2>
 
@@ -547,105 +550,121 @@ A conversational AI project exploring intelligent voice interaction, personal kn
 
 <h3>💻 Programming Languages</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=light" alt="Programming Languages"/>
-</picture>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,html,css&theme=dark" alt="Python, Java, C, JavaScript, HTML and CSS"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/SQL-2563EB?style=flat-square&logo=postgresql&logoColor=white"/>
 
 <h3>🤖 Artificial Intelligence & Machine Learning</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=light" alt="Machine Learning"/>
-</picture>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, Scikit-learn and OpenCV"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/NumPy-2563EB?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-2563EB?style=flat-square"/>
 <img src="https://img.shields.io/badge/XGBoost-0284C7?style=flat-square"/>
 <img src="https://img.shields.io/badge/CatBoost-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/YOLO-2563EB?style=flat-square"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/YOLO-0F172A?style=flat-square"/>
 <img src="https://img.shields.io/badge/MediaPipe-0284C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/SHAP-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/SHAP-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
 
 <h3>✨ Generative AI & Agentic Frameworks</h3>
 
-<img src="https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
 <img src="https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CrewAI-0284C7?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/MCP-0F172A?style=for-the-badge"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/OpenAI-2563EB?style=flat-square&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenRouter-0284C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hugging_Face-2563EB?style=flat-square&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenAI-0F172A?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenRouter-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/SPADE-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/XMPP-1D4ED8?style=flat-square"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/RAGAS-2563EB?style=flat-square"/>
 <img src="https://img.shields.io/badge/LlamaParse-0284C7?style=flat-square"/>
 <img src="https://img.shields.io/badge/Voyage_AI-1D4ED8?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS_Titan-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/AWS_Titan-232F3E?style=flat-square"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-0F172A?style=flat-square"/>
 
 <h3>🌐 Frontend & Backend Development</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,vite,fastapi,html,css&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=react,vite,fastapi,html,css&theme=light" alt="Web Development"/>
-</picture>
+<img src="https://skillicons.dev/icons?i=react,vite,fastapi,html,css&theme=dark" alt="React, Vite, FastAPI, HTML and CSS"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Streamlit-2563EB?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Native-0284C7?style=flat-square&logo=react&logoColor=white"/>
-<img src="https://img.shields.io/badge/Expo-0F172A?style=flat-square&logo=expo&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pygame-0284C7?style=flat-square"/>
 
 <h3>🗄️ Databases & Data Engineering</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,rabbitmq&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,rabbitmq&theme=light" alt="Databases"/>
-</picture>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,rabbitmq&theme=dark" alt="MongoDB, PostgreSQL and RabbitMQ"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MongoDB_Atlas-2563EB?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Atlas_Vector_Search-0284C7?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Atlas_Vector_Search-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/FAISS-0284C7?style=flat-square"/>
 <img src="https://img.shields.io/badge/LanceDB-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/GridFS-2563EB?style=flat-square"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/BM25-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/TF--IDF-1D4ED8?style=flat-square"/>
 <img src="https://img.shields.io/badge/Hybrid_Retrieval-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Vector_Embeddings-0F172A?style=flat-square"/>
 
 <h3>☁️ Cloud, DevOps & Infrastructure</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,azure,docker,git,github,githubactions,linux,bash&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,githubactions,linux,bash&theme=light" alt="Cloud and DevOps"/>
-</picture>
+<img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,githubactions,linux,bash&theme=dark" alt="AWS, Azure, Docker, Git, GitHub, GitHub Actions, Linux and Bash"/>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Amazon_EC2-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Docker_Compose-0284C7?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/Keycloak-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Amazon_EC2-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 <img src="https://img.shields.io/badge/CI%2FCD-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Model_Deployment-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/MLOps_Foundations-0F172A?style=flat-square"/>
 
 <h3>🛠️ Development Tools</h3>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode,idea,postman,raspberrypi&theme=dark"/>
-  <img src="https://skillicons.dev/icons?i=vscode,idea,postman,raspberrypi&theme=light" alt="Development Tools"/>
-</picture>
+<img src="https://skillicons.dev/icons?i=vscode,idea,postman,raspberrypi&theme=dark" alt="VS Code, IntelliJ IDEA, Postman and Raspberry Pi"/>
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Anaconda-44A833?style=flat-square&logo=anaconda&logoColor=white"/>
 <img src="https://img.shields.io/badge/Cursor-0F172A?style=flat-square"/>
-<img src="https://img.shields.io/badge/Claude_Code-2563EB?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenAI_Codex-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenAI_Codex-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square"/>
+
+<h3>🔌 Hardware & Embedded Systems</h3>
+
+<img src="https://img.shields.io/badge/Raspberry_Pi_4-A22846?style=flat-square&logo=raspberrypi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Raspberry_Pi_Pico-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Camera_Modules-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/HX711_Load_Cell-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/LCD_Display-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Stepper_Motors-0284C7?style=flat-square"/>
 
 </div>
 
@@ -685,7 +704,7 @@ A conversational AI project exploring intelligent voice interaction, personal kn
 
 <tr>
 <td align="center">🧠 <b>Machine Learning</b></td>
-<td>Classification, regression, predictive modeling and model optimization</td>
+<td>Classification, regression, clustering, predictive modeling and model optimization</td>
 </tr>
 
 <tr>
@@ -710,7 +729,7 @@ A conversational AI project exploring intelligent voice interaction, personal kn
 
 <tr>
 <td align="center">📊 <b>MLOps & LLMOps</b></td>
-<td>Model evaluation, monitoring, optimization and deployment</td>
+<td>Model evaluation, experiment tracking, versioning, monitoring and deployment</td>
 </tr>
 
 <tr>
@@ -731,6 +750,11 @@ A conversational AI project exploring intelligent voice interaction, personal kn
 <tr>
 <td align="center">🧩 <b>Expert Systems</b></td>
 <td>Knowledge representation, rule-based reasoning and intelligent decision support</td>
+</tr>
+
+<tr>
+<td align="center">🔌 <b>Embedded AI</b></td>
+<td>Hardware integration, sensor-based systems and intelligent edge applications</td>
 </tr>
 
 </table>
@@ -798,6 +822,10 @@ A conversational AI project exploring intelligent voice interaction, personal kn
 <a href="https://github.com/arrathikan?tab=repositories">
 <img src="https://img.shields.io/badge/View_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<p>
+<a href="https://github.com/arrathikan">View my live GitHub profile and contribution history</a>
+</p>
 
 </div>
 
@@ -930,7 +958,7 @@ After creating the workflow:
 | 👁️ **Multimodal Intelligence** | Combine vision, language and audio intelligence |
 | 🔗 **AI Integration** | Build MCP-enabled intelligent applications |
 | 🛡️ **AI Security** | Explore intelligent cybersecurity solutions |
-| ☁️ **Cloud Engineering** | Deploy and monitor production AI applications |
+| ☁️ **Cloud Engineering** | Deploy and monitor intelligent applications |
 | 🌍 **Open Source** | Contribute to the global AI developer community |
 | 📚 **AI Research** | Explore emerging models, architectures and technologies |
 | 💼 **Career Development** | Grow as an AI/ML Engineer |
@@ -982,6 +1010,10 @@ generative AI, research, open-source development and innovative software project
 <img src="https://img.shields.io/badge/GitHub-Follow_Me-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<a href="mailto:aravinthanarrathikan@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact_Me-0284C7?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 <a href="https://github.com/arrathikan?tab=repositories">
 <img src="https://img.shields.io/badge/Portfolio-Explore_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
@@ -1021,31 +1053,22 @@ generative AI, research, open-source development and innovative software project
 
 <!--
 
-PROFILE CONFIGURATION
+PROFILE NOTES
 
-Name: Aravinthan Arrathikasarma
-GitHub: arrathikan
 Theme: Royal Blue + Cyan + Navy
 
-Design:
-- Professional animated header
-- Responsive light and dark typing animations
-- Two-column featured project layout
-- All 12 projects
-- Categorized technology stack
-- Detailed AI engineering and research interests
-- Alternative GitHub statistics cards
-- Contribution activity graph and calendar
-- Optional contribution snake
-- Professional engineering workflow
-- Blue capsule footer
+The previous layout and all 12 featured projects are retained.
 
-Notes:
-- Planned and ongoing project capabilities are identified separately.
-- Unconfirmed repository URLs and social media links are omitted.
-- External statistics services have not been live-tested.
-- If statistics remain unavailable, generate and host SVG cards
-  directly in the profile repository using GitHub Actions.
-- The contribution snake requires the optional workflow setup.
+Technical skills have been expanded using the existing profile,
+CV and project technologies without adding excessive categories.
+
+Skills include technologies used and currently being explored.
+
+Planned and ongoing project capabilities are identified separately.
+
+External image and statistics services have not been live-tested.
+Their availability depends on third-party services.
+
+The contribution snake requires the optional GitHub Action.
 
 -->
