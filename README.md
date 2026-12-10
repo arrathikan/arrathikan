@@ -2,41 +2,36 @@
 
 <div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=220&section=header&text=Aravinthan%20Arrathikasarma&fontSize=37&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" alt="Profile Banner"/>
+
+<h3>Artificial Intelligence Undergraduate | AI/ML Developer | Intelligent Systems Developer</h3>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,50:EF93C4,100:FF69B4&height=200&section=header&animation=fadeIn"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=200&section=header&animation=fadeIn" alt="Header"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Systems;Generative+AI+%7C+LLMs+%7C+RAG;Machine+Learning+%7C+Agentic+AI;Computer+Vision+%7C+Multimodal+AI;From+Research+to+Real-World+Applications"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=2563EB&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Systems;Generative+AI+%7C+LLMs+%7C+RAG;Machine+Learning+%7C+Agentic+AI;Computer+Vision+%7C+Multimodal+AI;From+Research+to+Real-World+Applications" alt="Typing Animation"/>
 </picture>
 
-<h1>Hey there, I'm Aravinthan Arrathikasarma 👋</h1>
-
-<h3>AI Undergraduate | AI/ML Engineer | Intelligent Systems Developer</h3>
-
-<a href="https://github.com/arrathikan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FF69B4&center=true&vCenter=true&width=750&height=60&lines=Artificial+Intelligence+Undergraduate;Building+Intelligent+AI+Systems;Generative+AI+%7C+LLMs+%7C+RAG;Agentic+AI+%7C+Machine+Learning;Computer+Vision+%7C+Multimodal+AI;Turning+Ideas+into+Real-World+Solutions" alt="Typing SVG"/>
+<p>
+<a href="https://www.linkedin.com/in/aravinthan-arrathikasarma/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
+<a href="https://github.com/arrathikan">
+<img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://github.com/arrathikan?tab=repositories">
+<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/>
+</a>
+</p>
+
+<p>
+<img src="https://komarev.com/ghpvc/?username=arrathikan&label=Profile%20Views&color=2563EB&style=flat-square" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/arrathikan?style=flat-square&color=2563EB&label=Followers" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/arrathikan?style=flat-square&color=0284C7&label=Stars" alt="Stars"/>
+</p>
 
 <br/>
 
-<a href="https://github.com/arrathikan?tab=followers">
-  <img src="https://img.shields.io/github/followers/arrathikan?label=Followers&style=for-the-badge&color=EF93C4&labelColor=161B22&logo=github"/>
-</a>
-<a href="https://github.com/arrathikan?tab=repositories">
-  <img src="https://img.shields.io/github/stars/arrathikan?label=Stars&style=for-the-badge&color=FF69B4&labelColor=161B22&logo=github"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=arrathikan&label=Profile+Views&color=FF69B4&style=for-the-badge"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/aravinthan-arrathikasarma/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/arrathikan">
-  <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<i>Don't just build models. Build systems that make a difference.</i>
+<i>Engineering intelligent systems that turn ideas into real-world impact.</i>
 
 </div>
 
@@ -50,26 +45,36 @@
 <tr>
 <td width="65%" valign="middle">
 
-I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of Moratuwa, Sri Lanka**, passionate about designing and developing intelligent systems that solve real-world problems.
+I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of Moratuwa, Sri Lanka**, passionate about developing intelligent applications that combine artificial intelligence and modern software engineering.
+
+My work focuses on building end-to-end AI systems, from data processing and model development to backend integration, evaluation and cloud deployment.
 
 - 🎓 Artificial Intelligence undergraduate
-- 🤖 Passionate about AI Engineering & Machine Learning
-- 🧠 Building LLM, RAG and Agentic AI applications
-- 🔗 Exploring autonomous agents and MCP
-- 👁️ Interested in Computer Vision and Multimodal AI
-- ⚙️ Developing scalable AI-powered backend systems
-- ☁️ Exploring Cloud Computing, MLOps and LLMOps
-- 🚀 Turning innovative ideas into practical applications
-- 💼 Open to AI/ML Engineering internship opportunities
+- 🤖 AI Engineering & Machine Learning
+- 🧠 Generative AI, LLMs and Advanced RAG
+- 🔗 Agentic AI, MCP and Multi-Agent Systems
+- 👁️ Computer Vision and Multimodal AI
+- 🛡️ AI-powered cybersecurity
+- ⚙️ Intelligent automation and backend engineering
+- ☁️ Cloud Computing, MLOps and LLMOps
+- 🚀 Building practical AI-powered applications
+
+**Currently open to AI/ML Engineering opportunities.**
 
 </td>
-<td width="35%" align="center">
+<td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/arrathikan.png" width="230" alt="Aravinthan"/>
+<img src="https://github.com/arrathikan.png" width="210" alt="Aravinthan Arrathikasarma"/>
 
-<h3>Aravinthan</h3>
+<h3>Aravinthan Arrathikasarma</h3>
 
-<img src="https://img.shields.io/badge/AI_Engineer_in_the_Making-FF69B4?style=flat-square"/>
+AI Undergraduate<br/>
+University of Moratuwa<br/>
+Sri Lanka
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AI_Engineer_in_the_Making-2563EB?style=flat-square"/>
 
 </td>
 </tr>
@@ -83,45 +88,460 @@ I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of M
 
 ---
 
-<!-- ==================== AI ENGINEERING ==================== -->
+<!-- ==================== FEATURED PROJECTS ==================== -->
 
-<h2 align="center">🧠 AI Engineering Expertise & Interests</h2>
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+<i>Transforming artificial intelligence into practical, intelligent and impactful applications.</i>
+</p>
+
+<br/>
+
+<table width="100%">
+
+<!-- ==================== PROJECT 01 & 02 ==================== -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🌱 VerdeAI</h3>
+
+<h4 align="center">AI-Powered Sustainability Assistant</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Team_Project-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-0F172A?style=flat-square"/>
+</p>
+
+An intelligent sustainability and environmental compliance platform designed to support ISO 14001 gap analysis and evidence-based recommendations.
+
+**Key Features**
+
+- AI-powered compliance gap analysis
+- Retrieval-Augmented Generation
+- LangGraph agentic workflows
+- Hybrid semantic and keyword retrieval
+- Document processing and contextual chunking
+- Multi-tenant architecture
+- Evidence-based recommendations
+- Asynchronous document processing
+
+**Technology Stack**
+
+`Python` `FastAPI` `LangChain` `LangGraph` `RAG` `MongoDB Atlas` `RabbitMQ` `Keycloak` `Docker` `AWS Titan`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ CyberSentinel AI</h3>
+
+<h4 align="center">Intelligent Cybersecurity Platform</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/In_Development-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_Cybersecurity-0F172A?style=flat-square"/>
+</p>
+
+An AI-powered cybersecurity platform designed to detect malicious network traffic and support explainable AI-assisted security investigations.
+
+**Features & Development Focus**
+
+- XGBoost-based intrusion detection
+- Explainable AI using SHAP
+- Network traffic classification
+- CSV, manual and API-based predictions
+- PostgreSQL prediction history
+- Intelligent alert grouping
+- Agentic threat investigation
+- MCP-based tool integration
+
+**Technology Stack**
+
+`Python` `XGBoost` `SHAP` `FastAPI` `PostgreSQL` `React` `Docker` `LangGraph` `MCP`
+
+<p align="center">
+<a href="https://github.com/arrathikan/CyberSentinel-AI">
+<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<!-- ==================== PROJECT 03 & 04 ==================== -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🔎 ReFind AI</h3>
+
+<h4 align="center">AI-Powered Lost & Found Platform</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/In_Development-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Multimodal_AI-0F172A?style=flat-square"/>
+</p>
+
+An intelligent lost-and-found platform designed to help people recover missing belongings through AI-powered visual and semantic matching.
+
+**Development Focus**
+
+- Multimodal image and text matching
+- Visual similarity search
+- Semantic item matching
+- Image and text embeddings
+- Intelligent match recommendations
+- Responsive web application
+- Cross-platform mobile application
+
+**Technology Stack & Exploration**
+
+`Python` `Computer Vision` `CLIP` `SigLIP` `Embeddings` `React` `React Native` `Expo`
+
+<p align="center">
+<a href="https://github.com/arrathikan/ReFind-AI">
+<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">⚡ WattOptima</h3>
+
+<h4 align="center">ML-Powered Workload Optimization</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/ML_Research-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Version_1-0F172A?style=flat-square"/>
+</p>
+
+A machine learning research project focused on predicting computational workload execution time and supporting intelligent resource optimization.
+
+**Key Features**
+
+- Automated benchmark data collection
+- Cross-platform hardware benchmarking
+- Hardware-aware runtime prediction
+- CatBoost and Ridge regression
+- Model performance evaluation
+- Interactive prediction dashboard
+- AWS EC2 cloud deployment
+
+**Technology Stack**
+
+`Python` `CatBoost` `Scikit-learn` `Pandas` `NumPy` `Streamlit` `AWS EC2`
+
+<p align="center">
+<a href="https://github.com/arrathikan/WattOptima">
+<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<!-- ==================== PROJECT 05 & 06 ==================== -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">📚 Research Assistant for PDFs</h3>
+
+<h4 align="center">Advanced RAG & Document Intelligence</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Generative_AI-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Advanced_RAG-0F172A?style=flat-square"/>
+</p>
+
+An intelligent document research assistant designed to provide evidence-grounded answers from uploaded PDF documents.
+
+**Key Features**
+
+- Retrieval-Augmented Generation
+- Voyage AI embeddings
+- LlamaParse document processing
+- MongoDB Atlas Vector Search
+- BM25 keyword retrieval
+- Reciprocal Rank Fusion
+- RAGAS evaluation
+- Document previews and evidence citations
+
+**Technology Stack**
+
+`Python` `FastAPI` `React` `Vite` `Voyage AI` `LlamaParse` `MongoDB` `RAGAS` `Docker`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🔧 Fixora AI</h3>
+
+<h4 align="center">Multimodal Intelligent Repair Assistant</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Planned_Project-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Multimodal_AI-0F172A?style=flat-square"/>
+</p>
+
+An intelligent repair assistant designed to help users diagnose everyday device problems through interactive visual and voice-based AI guidance.
+
+**Planned Capabilities**
+
+- AI-powered visual fault identification
+- Live camera-based assistance
+- Step-by-step repair instructions
+- Interactive voice guidance
+- Visual explanations and annotations
+- Repair progress monitoring
+- Safety-aware recommendations
+- Multimodal AI reasoning
+
+**Technology Exploration**
+
+`Multimodal LLMs` `Computer Vision` `Voice AI` `AI Agents` `RAG` `Real-Time AI`
+
+</td>
+</tr>
+
+<!-- ==================== PROJECT 07 & 08 ==================== -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🥬 Automated Vegetable Recognition & Billing Machine</h3>
+
+<h4 align="center">Embedded AI & Computer Vision</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Hardware_AI-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Computer_Vision-0F172A?style=flat-square"/>
+</p>
+
+An intelligent hardware system designed to recognize vegetables and automate the retail billing process.
+
+**Key Features**
+
+- Camera-based vegetable recognition
+- Computer vision-based classification
+- Weight measurement
+- Automated price calculation
+- Intelligent billing interface
+- Raspberry Pi integration
+
+**Technology Stack**
+
+`Python` `OpenCV` `Computer Vision` `Raspberry Pi` `Sensors` `Embedded Systems`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">📧 AI-Powered Automated Email Generator</h3>
+
+<h4 align="center">Generative AI & Automation</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/AI_Automation-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-0F172A?style=flat-square"/>
+</p>
+
+An AI-powered email generation system designed to streamline professional communication through intelligent content generation.
+
+**Key Features & Focus**
+
+- AI-powered email generation
+- Context-aware content generation
+- Professional communication assistance
+- Prompt engineering
+- Natural language processing
+- Workflow automation
+
+**Technology Stack**
+
+`Python` `LLMs` `Generative AI` `NLP` `Prompt Engineering`
+
+</td>
+</tr>
+
+<!-- ==================== PROJECT 09 & 10 ==================== -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">🚆 Railway Platform Coordination System</h3>
+
+<h4 align="center">Multi-Agent Intelligent Systems</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Multi_Agent_Systems-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Simulation-0F172A?style=flat-square"/>
+</p>
+
+A multi-agent railway coordination system that simulates intelligent platform allocation and communication between autonomous agents.
+
+**Key Features**
+
+- Autonomous intelligent agents
+- Agent-to-agent communication
+- Coordination and negotiation
+- Railway platform allocation
+- Real-time simulation
+- XMPP-based messaging
+
+**Technology Stack**
+
+`Python` `SPADE` `XMPP` `Pygame` `Multi-Agent Systems`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">☀️ Sri Lankan Solar Power Advisor</h3>
+
+<h4 align="center">Knowledge-Based Expert System</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Expert_System-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Rule_Based_AI-0F172A?style=flat-square"/>
+</p>
+
+A knowledge-based expert system designed to help Sri Lankan households identify suitable solar power configurations.
+
+**Key Features**
+
+- Rule-based expert recommendations
+- Grid-connected system recommendations
+- Hybrid and off-grid system evaluation
+- Estimated solar panel requirements
+- Roof suitability assessment
+- Explainable rule-based decisions
+
+**Technology Stack**
+
+`Python` `CLIPS` `Expert Systems` `Knowledge Base` `Inference Engine`
+
+</td>
+</tr>
+
+<!-- ==================== PROJECT 11 & 12 ==================== -->
+
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💻 Programming Assistant AI</h3>
+
+<h4 align="center">Context-Aware AI Coding Assistant</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Developer_Tools-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Generative_AI-0F172A?style=flat-square"/>
+</p>
+
+An intelligent programming assistant designed to help developers understand, generate and improve source code using context-aware AI.
+
+**Key Areas**
+
+- Retrieval-Augmented Generation
+- Intelligent code suggestions
+- FAISS and LanceDB vector search
+- Context-aware conversations
+- MongoDB conversation history
+- VS Code integration
+
+**Technology Stack**
+
+`Python` `LLMs` `RAG` `FAISS` `LanceDB` `MongoDB`
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🎙️ Personal AI Voice Assistant</h3>
+
+<h4 align="center">Conversational Artificial Intelligence</h4>
+
+<p align="center">
+<img src="https://img.shields.io/badge/Evolving_Project-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Voice_AI-0F172A?style=flat-square"/>
+</p>
+
+A conversational AI project exploring intelligent voice interaction, personal knowledge retrieval and autonomous task management.
+
+**Planned Capabilities**
+
+- Natural voice conversations
+- Speech-to-text and text-to-speech
+- Short-term and long-term memory
+- Personal knowledge retrieval
+- Intelligent AI agents
+- Task management and reminders
+- Multilingual conversations
+
+**Technology Exploration**
+
+`Python` `LLMs` `RAG` `Voice AI` `AI Agents` `FastAPI`
+
+</td>
+</tr>
+
+</table>
+
+<br/>
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Generative_AI-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Deep_Learning-D957A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer_Vision-FF69B4?style=for-the-badge"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/Large_Language_Models-161B22?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Agentic_AI-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multi_Agent_Systems-D957A0?style=for-the-badge"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/MCP-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Multimodal_AI-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Vector_Search-D957A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NLP-161B22?style=for-the-badge"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/AI_Automation-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MLOps-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LLMOps-D957A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_System_Architecture-161B22?style=for-the-badge"/>
+<a href="https://github.com/arrathikan?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_My_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ==================== TECHNOLOGY STACK ==================== -->
+<!-- ==================== AI ENGINEERING FOCUS ==================== -->
 
-<h2 align="center">⚡ Technical Stack</h2>
+<h2 align="center">🧠 AI Engineering Focus</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Generative_AI-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Machine_Learning-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep_Learning-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer_Vision-0369A1?style=for-the-badge"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Large_Language_Models-0F172A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/RAG-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Agentic_AI-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multi_Agent_Systems-1D4ED8?style=for-the-badge"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/MCP-0369A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multimodal_AI-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Vector_Search-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NLP-0F172A?style=for-the-badge"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Explainable_AI-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Automation-0369A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MLOps-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMOps-0284C7?style=for-the-badge"/>
+
+</div>
+
+---
+
+<!-- ==================== TECH STACK ==================== -->
+
+<h2 align="center">⚡ Technical Skills & Technologies</h2>
 
 <div align="center">
 
@@ -141,33 +561,34 @@ I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of M
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square"/>
-<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black"/>
-<img src="https://img.shields.io/badge/YOLO-111111?style=flat-square"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square"/>
+<img src="https://img.shields.io/badge/NumPy-2563EB?style=flat-square&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-0F172A?style=flat-square&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/XGBoost-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/CatBoost-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/YOLO-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/MediaPipe-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/SHAP-0F172A?style=flat-square"/>
 
 <h3>✨ Generative AI & Agentic Frameworks</h3>
 
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-<img src="https://img.shields.io/badge/LangGraph-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CrewAI-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MCP-161B22?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-0F172A?style=for-the-badge&logo=langchain&logoColor=white"/>
+<img src="https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CrewAI-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MCP-0F172A?style=for-the-badge"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenRouter-6467F2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+<img src="https://img.shields.io/badge/OpenAI-2563EB?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-0F172A?style=flat-square&logo=ollama&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenRouter-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hugging_Face-2563EB?style=flat-square&logo=huggingface&logoColor=white"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/RAGAS-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/LlamaParse-FF69B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Voyage_AI-D957A0?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS_Titan-232F3E?style=flat-square"/>
+<img src="https://img.shields.io/badge/RAGAS-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/LlamaParse-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Voyage_AI-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/AWS_Titan-0F172A?style=flat-square"/>
 
 <h3>🌐 Frontend & Backend Development</h3>
 
@@ -178,12 +599,12 @@ I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of M
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black"/>
-<img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_APIs-FF69B4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Streamlit-2563EB?style=flat-square&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/React_Native-0284C7?style=flat-square&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/Expo-0F172A?style=flat-square&logo=expo&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_APIs-1D4ED8?style=flat-square"/>
 
-<h3>🗄️ Databases & Vector Search</h3>
+<h3>🗄️ Databases & Data Engineering</h3>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,rabbitmq&theme=dark"/>
@@ -192,12 +613,12 @@ I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of M
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/MongoDB_Atlas-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Atlas_Vector_Search-00684A?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-0467DF?style=flat-square"/>
-<img src="https://img.shields.io/badge/LanceDB-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/BM25-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Hybrid_Retrieval-FF69B4?style=flat-square"/>
+<img src="https://img.shields.io/badge/MongoDB_Atlas-2563EB?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Atlas_Vector_Search-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/FAISS-1D4ED8?style=flat-square"/>
+<img src="https://img.shields.io/badge/LanceDB-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/BM25-0284C7?style=flat-square"/>
+<img src="https://img.shields.io/badge/Hybrid_Retrieval-2563EB?style=flat-square"/>
 
 <h3>☁️ Cloud, DevOps & Infrastructure</h3>
 
@@ -208,9 +629,10 @@ I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of M
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-<img src="https://img.shields.io/badge/CI%2FCD-FF69B4?style=flat-square"/>
+<img src="https://img.shields.io/badge/Amazon_EC2-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Docker_Compose-0284C7?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keycloak-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/CI%2FCD-2563EB?style=flat-square"/>
 
 <h3>🛠️ Development Tools</h3>
 
@@ -221,266 +643,9 @@ I am a **BSc (Hons) Artificial Intelligence undergraduate at the University of M
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Cursor-161B22?style=flat-square"/>
-<img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat-square"/>
-
-</div>
-
----
-
-<!-- ==================== FEATURED PROJECTS ==================== -->
-
-<h2 align="center">🚀 Featured Projects</h2>
-
-<p align="center">
-  <i>Building intelligent solutions for real-world challenges.</i>
-</p>
-
-<table width="100%">
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🌱 VerdeAI</h3>
-
-<h4 align="center">AI-Powered Sustainability Assistant</h4>
-
-An intelligent environmental compliance assistant designed to support ISO 14001 gap analysis, document intelligence and evidence-based recommendations.
-
-**Key Features**
-
-- Retrieval-Augmented Generation
-- Hybrid semantic and keyword retrieval
-- LangGraph agentic workflows
-- Document processing and embeddings
-- Environmental compliance analysis
-- Multi-tenant architecture
-
-<p align="center">
-<img src="https://img.shields.io/badge/LangGraph-FF69B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/RAG-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/>
-<img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square"/>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🛡️ CyberSentinel AI</h3>
-
-<h4 align="center">Intelligent Cybersecurity Platform</h4>
-
-An AI-powered network intrusion detection platform focused on identifying suspicious network traffic and supporting intelligent security investigations.
-
-**Key Features & Development Focus**
-
-- Machine learning-based intrusion detection
-- XGBoost classification
-- Explainable AI using SHAP
-- Network traffic analysis
-- PostgreSQL-based prediction history
-- Intelligent threat investigation
-
-<p align="center">
-<img src="https://img.shields.io/badge/XGBoost-FF6600?style=flat-square"/>
-<img src="https://img.shields.io/badge/SHAP-FF69B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square"/>
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square"/>
-</p>
-
-<p align="center">
-<a href="https://github.com/arrathikan/CyberSentinel-AI">
-<img src="https://img.shields.io/badge/View_Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🔎 ReFind AI</h3>
-
-<h4 align="center">Intelligent Lost & Found Platform</h4>
-
-An ongoing AI-powered platform designed to help people recover lost belongings through intelligent matching of lost and found item reports.
-
-**Development Focus**
-
-- Multimodal AI
-- Image and text similarity
-- Semantic item matching
-- Intelligent recommendations
-- Web and mobile applications
-
-<p align="center">
-<img src="https://img.shields.io/badge/Multimodal_AI-FF69B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Computer_Vision-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Expo-161B22?style=flat-square"/>
-</p>
-
-<p align="center">
-<a href="https://github.com/arrathikan/ReFind-AI">
-<img src="https://img.shields.io/badge/View_Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">⚡ WattOptima</h3>
-
-<h4 align="center">AI-Powered Workload Optimization</h4>
-
-A machine learning research project focused on predicting computational workload execution time and supporting efficient resource utilization.
-
-**Key Features**
-
-- Automated benchmark data collection
-- Hardware-aware runtime prediction
-- Machine learning regression
-- CatBoost model development
-- Cross-platform benchmarking
-- Cloud-deployed prediction interface
-
-<p align="center">
-<img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square"/>
-<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square"/>
-</p>
-
-<p align="center">
-<a href="https://github.com/arrathikan/WattOptima">
-<img src="https://img.shields.io/badge/View_Repository-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">📚 Research Assistant for PDFs</h3>
-
-<h4 align="center">AI Document Intelligence</h4>
-
-An intelligent research assistant designed to provide evidence-grounded answers from uploaded PDF documents.
-
-**Key Features**
-
-- Retrieval-Augmented Generation
-- Voyage AI embeddings
-- LlamaParse document processing
-- Hybrid retrieval with BM25
-- Reciprocal Rank Fusion
-- RAGAS evaluation
-- Document preview and citations
-
-<p align="center">
-<img src="https://img.shields.io/badge/RAG-FF69B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Voyage_AI-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square"/>
-<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square"/>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">💻 Programming Assistant AI</h3>
-
-<h4 align="center">Context-Aware Coding Assistant</h4>
-
-An AI-powered programming assistant designed to help developers understand, generate and improve source code.
-
-**Key Features**
-
-- Context-aware code assistance
-- Retrieval-Augmented Generation
-- FAISS and LanceDB vector search
-- MongoDB conversation history
-- VS Code integration
-- Intelligent code suggestions
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLMs-FF69B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/FAISS-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/LanceDB-161B22?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🥬 Automated Smart Billing System</h3>
-
-<h4 align="center">Computer Vision & Embedded AI</h4>
-
-An AI-powered hardware system designed to recognize vegetables and automate the billing process.
-
-**Key Features**
-
-- Camera-based vegetable recognition
-- Computer vision
-- Weight measurement
-- Automated price calculation
-- Raspberry Pi integration
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square"/>
-<img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square"/>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">🎙️ Personal AI Voice Assistant</h3>
-
-<h4 align="center">Conversational Artificial Intelligence</h4>
-
-An evolving conversational AI project designed to create a more intelligent and interactive personal assistant.
-
-**Planned Capabilities**
-
-- Natural voice interaction
-- Context-aware conversations
-- Short-term and long-term memory
-- Personal knowledge retrieval
-- Tool-using AI agents
-- Task management and automation
-
-<p align="center">
-<img src="https://img.shields.io/badge/Voice_AI-FF69B4?style=flat-square"/>
-<img src="https://img.shields.io/badge/LLMs-EF93C4?style=flat-square"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square"/>
-<img src="https://img.shields.io/badge/AI_Agents-161B22?style=flat-square"/>
-</p>
-
-</td>
-</tr>
-
-</table>
-
-<br/>
-
-<div align="center">
-
-<a href="https://github.com/arrathikan?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_My_Projects-FF69B4?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<img src="https://img.shields.io/badge/Cursor-0F172A?style=flat-square"/>
+<img src="https://img.shields.io/badge/Claude_Code-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenAI_Codex-0284C7?style=flat-square"/>
 
 </div>
 
@@ -492,58 +657,83 @@ An evolving conversational AI project designed to create a more intelligent and 
 
 <div align="center">
 
-| Domain | Research & Development Focus |
-| :--- | :--- |
-| 🤖 Agentic AI | Autonomous agents, reasoning and tool execution |
-| ✨ Generative AI | LLM-powered intelligent applications |
-| 📚 Advanced RAG | Hybrid retrieval, reranking and evaluation |
-| 🔗 Model Context Protocol | AI integration with external tools and services |
-| 🧠 Machine Learning | Predictive modeling and explainable AI |
-| 👁️ Multimodal AI | Visual, textual and audio intelligence |
-| 🛡️ AI Cybersecurity | Intelligent network threat detection |
-| ⚙️ AI Automation | Autonomous business and engineering workflows |
-| 📊 MLOps & LLMOps | Model evaluation, monitoring and deployment |
-| ☁️ AI Infrastructure | Scalable cloud-based intelligent systems |
+<table width="100%">
+<tr>
+<th align="center">Domain</th>
+<th align="left">Research & Development Focus</th>
+</tr>
 
-</div>
+<tr>
+<td align="center">🤖 <b>Agentic AI</b></td>
+<td>Autonomous agents, reasoning, planning and intelligent tool execution</td>
+</tr>
 
----
+<tr>
+<td align="center">✨ <b>Generative AI</b></td>
+<td>Large language models, prompt engineering and LLM-powered applications</td>
+</tr>
 
-<!-- ==================== ENGINEERING WORKFLOW ==================== -->
+<tr>
+<td align="center">📚 <b>Advanced RAG</b></td>
+<td>Hybrid retrieval, embeddings, contextual chunking, reranking and evaluation</td>
+</tr>
 
-<h2 align="center">⚙️ How I Build Intelligent Systems</h2>
+<tr>
+<td align="center">🔗 <b>Model Context Protocol</b></td>
+<td>AI integration with external tools, resources and intelligent services</td>
+</tr>
 
-<div align="center">
+<tr>
+<td align="center">🧠 <b>Machine Learning</b></td>
+<td>Classification, regression, predictive modeling and model optimization</td>
+</tr>
 
-<img src="https://img.shields.io/badge/01-Problem_Identification-FF69B4?style=for-the-badge"/>
+<tr>
+<td align="center">👁️ <b>Multimodal AI</b></td>
+<td>Visual, textual and audio intelligence across different modalities</td>
+</tr>
 
-<br/>↓<br/>
+<tr>
+<td align="center">🛡️ <b>AI Cybersecurity</b></td>
+<td>Intelligent network intrusion detection and AI-assisted threat investigation</td>
+</tr>
 
-<img src="https://img.shields.io/badge/02-Research_and_System_Architecture-EF93C4?style=for-the-badge"/>
+<tr>
+<td align="center">🔍 <b>Explainable AI</b></td>
+<td>Model interpretability, transparent predictions and trustworthy AI</td>
+</tr>
 
-<br/>↓<br/>
+<tr>
+<td align="center">⚙️ <b>AI Automation</b></td>
+<td>Intelligent business workflows, API integration and autonomous task execution</td>
+</tr>
 
-<img src="https://img.shields.io/badge/03-Data_Engineering_and_Model_Development-D957A0?style=for-the-badge"/>
+<tr>
+<td align="center">📊 <b>MLOps & LLMOps</b></td>
+<td>Model evaluation, monitoring, optimization and deployment</td>
+</tr>
 
-<br/>↓<br/>
+<tr>
+<td align="center">🕸️ <b>Multi-Agent Systems</b></td>
+<td>Agent communication, coordination, negotiation and collaboration</td>
+</tr>
 
-<img src="https://img.shields.io/badge/04-AI_Agents_and_Intelligence_Layer-FF69B4?style=for-the-badge"/>
+<tr>
+<td align="center">☁️ <b>AI Infrastructure</b></td>
+<td>Cloud computing, distributed services and scalable intelligent systems</td>
+</tr>
 
-<br/>↓<br/>
+<tr>
+<td align="center">🎙️ <b>Voice AI</b></td>
+<td>Conversational intelligence, speech processing and interactive voice interfaces</td>
+</tr>
 
-<img src="https://img.shields.io/badge/05-Backend_and_Database_Integration-EF93C4?style=for-the-badge"/>
+<tr>
+<td align="center">🧩 <b>Expert Systems</b></td>
+<td>Knowledge representation, rule-based reasoning and intelligent decision support</td>
+</tr>
 
-<br/>↓<br/>
-
-<img src="https://img.shields.io/badge/06-Frontend_and_User_Experience-D957A0?style=for-the-badge"/>
-
-<br/>↓<br/>
-
-<img src="https://img.shields.io/badge/07-Testing_and_Model_Evaluation-FF69B4?style=for-the-badge"/>
-
-<br/>↓<br/>
-
-<img src="https://img.shields.io/badge/08-Cloud_Deployment_and_Monitoring-EF93C4?style=for-the-badge"/>
+</table>
 
 </div>
 
@@ -555,37 +745,59 @@ An evolving conversational AI project designed to create a more intelligent and 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=arrathikan&show_icons=true&hide_border=true&bg_color=161B22&title_color=FF69B4&text_color=F8BBD0&icon_color=EF93C4&rank_icon=github"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=arrathikan&show_icons=true&hide_border=true&bg_color=FFF5FA&title_color=D957A0&text_color=633B55&icon_color=FF69B4&rank_icon=github" alt="GitHub Stats"/>
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=arrathikan&layout=compact&hide_border=true&bg_color=161B22&title_color=FF69B4&text_color=F8BBD0&langs_count=8"/>
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arrathikan&layout=compact&hide_border=true&bg_color=FFF5FA&title_color=D957A0&text_color=633B55&langs_count=8" alt="Top Languages"/>
-</picture>
+<a href="https://github.com/arrathikan">
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arrathikan&theme=github_dark" alt="GitHub Profile Summary"/>
+</a>
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=arrathikan&hide_border=true&background=161B22&ring=FF69B4&fire=FF69B4&currStreakLabel=EF93C4&currStreakNum=F8BBD0&sideNums=F8BBD0&sideLabels=EF93C4&dates=BC9BAB&stroke=FF69B4"/>
-  <img width="75%" src="https://streak-stats.demolab.com/?user=arrathikan&hide_border=true&background=FFF5FA&ring=FF69B4&fire=FF69B4&currStreakLabel=D957A0&currStreakNum=633B55&sideNums=633B55&sideLabels=D957A0&dates=966782&stroke=EF93C4" alt="GitHub Streak"/>
-</picture>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=arrathikan&theme=github_dark" alt="GitHub Statistics"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=arrathikan&theme=github_dark" alt="Repository Languages"/>
+
+<br/><br/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=arrathikan&theme=github_dark" alt="Most Committed Languages"/>
+
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=arrathikan&theme=github_dark&utcOffset=5.5" alt="Productive Time"/>
+
+<br/><br/>
+
+<a href="https://github.com/arrathikan">
+<img width="85%" src="https://streak-stats.demolab.com/?user=arrathikan&theme=github-dark-blue&hide_border=true&border_radius=8" alt="GitHub Contribution Streak"/>
+</a>
 
 </div>
 
 ---
 
-<!-- ==================== ACTIVITY GRAPH ==================== -->
+<!-- ==================== CONTRIBUTION ACTIVITY ==================== -->
 
 <h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=arrathikan&bg_color=161B22&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&area_color=EF93C4&hide_border=true&custom_title=Aravinthan%27s%20Contribution%20Graph"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arrathikan&bg_color=FFF5FA&color=D957A0&line=FF69B4&point=EF93C4&area=true&area_color=F8BBD0&hide_border=true&custom_title=Aravinthan%27s%20Contribution%20Graph" alt="Contribution Activity"/>
-</picture>
+<a href="https://github.com/arrathikan">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=arrathikan&bg_color=0D1117&color=60A5FA&line=3B82F6&point=38BDF8&area=true&area_color=2563EB&hide_border=true&radius=8&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Contribution Activity Graph"/>
+</a>
+
+<br/><br/>
+
+<h3>Contribution Calendar</h3>
+
+<a href="https://github.com/arrathikan">
+<img width="100%" src="https://ghchart.rshah.org/2563EB/arrathikan" alt="GitHub Contribution Calendar"/>
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/arrathikan#js-contribution-activity">
+<img src="https://img.shields.io/badge/View_Contribution_Activity-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/arrathikan?tab=repositories">
+<img src="https://img.shields.io/badge/View_Repositories-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -594,15 +806,14 @@ An evolving conversational AI project designed to create a more intelligent and 
 <!-- ==================== CONTRIBUTION SNAKE ==================== -->
 
 <!--
-OPTIONAL CONTRIBUTION SNAKE
 
-This section is hidden until the required GitHub Action is configured,
-so your profile will not display a broken snake image.
+OPTIONAL CONTRIBUTION SNAKE SETUP
 
-Create this file in your profile repository:
+Create the following file in your GitHub profile repository:
+
 .github/workflows/snake.yml
 
-Copy the following YAML into that file:
+Paste the following YAML into that file:
 
 name: Generate Contribution Snake
 
@@ -620,15 +831,15 @@ jobs:
     timeout-minutes: 10
 
     steps:
-      - name: Generate Snake
+      - name: Generate Contribution Snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: arrathikan
           outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=#FF69B4&color_dots=#FFF0F7,#F8BBD0,#EF93C4,#E75480,#C71585
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF69B4
+            dist/github-contribution-grid-snake.svg?color_snake=#2563EB&color_dots=#EFF6FF,#BFDBFE,#60A5FA,#3B82F6,#1D4ED8
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#38BDF8
 
-      - name: Publish Snake
+      - name: Publish Contribution Snake
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
@@ -636,59 +847,117 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-After running the workflow successfully, move the following
-HTML outside this comment to display the contribution snake.
+After creating the workflow:
+
+1. Go to the Actions tab.
+2. Select Generate Contribution Snake.
+3. Click Run workflow.
+4. Wait for the workflow to finish successfully.
+5. Uncomment the HTML section below.
+
+-->
+
+<!--
 
 <h2 align="center">🐍 Contribution Snake</h2>
 
 <div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arrathikan/arrathikan/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arrathikan/arrathikan/output/github-contribution-grid-snake.svg"/>
   <img width="100%" src="https://raw.githubusercontent.com/arrathikan/arrathikan/output/github-contribution-grid-snake.svg" alt="Contribution Snake"/>
 </picture>
+
 </div>
 
 -->
 
-<!-- ==================== CURRENT GOALS ==================== -->
+<!-- ==================== ENGINEERING WORKFLOW ==================== -->
 
-<h2 align="center">🎯 My Current Goals</h2>
+<h2 align="center">⚙️ How I Build Intelligent Systems</h2>
 
 <div align="center">
 
-| Goal | Focus |
-| :--- | :--- |
-| 🚀 Production AI | Build reliable, scalable AI applications |
-| 🤖 Autonomous Agents | Develop advanced agentic AI systems |
-| 👁️ Multimodal Intelligence | Combine vision, language and audio |
-| 🔗 AI Integration | Explore MCP and intelligent automation |
-| ☁️ Cloud Engineering | Deploy and monitor AI applications |
-| 🌍 Open Source | Contribute to the AI developer community |
-| 📚 Research | Experiment with emerging AI technologies |
-| 💼 Career | Grow as an AI/ML Engineer |
+<p>
+<i>From initial research to intelligent, scalable applications.</i>
+</p>
+
+<img src="https://img.shields.io/badge/01-Problem_Identification-1E3A8A?style=for-the-badge"/>
+
+<br/>↓<br/>
+
+<img src="https://img.shields.io/badge/02-Research_and_System_Architecture-1D4ED8?style=for-the-badge"/>
+
+<br/>↓<br/>
+
+<img src="https://img.shields.io/badge/03-Data_Engineering_and_Model_Development-2563EB?style=for-the-badge"/>
+
+<br/>↓<br/>
+
+<img src="https://img.shields.io/badge/04-AI_Agents_and_Intelligence_Layer-3B82F6?style=for-the-badge"/>
+
+<br/>↓<br/>
+
+<img src="https://img.shields.io/badge/05-Backend_and_Database_Integration-0284C7?style=for-the-badge"/>
+
+<br/>↓<br/>
+
+<img src="https://img.shields.io/badge/06-Frontend_and_User_Experience-0369A1?style=for-the-badge"/>
+
+<br/>↓<br/>
+
+<img src="https://img.shields.io/badge/07-Testing_and_Model_Evaluation-2563EB?style=for-the-badge"/>
+
+<br/>↓<br/>
+
+<img src="https://img.shields.io/badge/08-Cloud_Deployment_and_Monitoring-1D4ED8?style=for-the-badge"/>
 
 </div>
 
 ---
 
-<!-- ==================== PHILOSOPHY ==================== -->
+<!-- ==================== CURRENT GOALS ==================== -->
+
+<h2 align="center">🎯 Current Goals</h2>
+
+<div align="center">
+
+| Goal | Focus |
+| :--- | :--- |
+| 🚀 **Production AI** | Build reliable and scalable AI applications |
+| 🤖 **Agentic AI** | Develop autonomous and collaborative intelligent agents |
+| 👁️ **Multimodal Intelligence** | Combine vision, language and audio intelligence |
+| 🔗 **AI Integration** | Build MCP-enabled intelligent applications |
+| 🛡️ **AI Security** | Explore intelligent cybersecurity solutions |
+| ☁️ **Cloud Engineering** | Deploy and monitor production AI applications |
+| 🌍 **Open Source** | Contribute to the global AI developer community |
+| 📚 **AI Research** | Explore emerging models, architectures and technologies |
+| 💼 **Career Development** | Grow as an AI/ML Engineer |
+
+</div>
+
+---
+
+<!-- ==================== ENGINEERING PHILOSOPHY ==================== -->
 
 <h2 align="center">💡 My Engineering Philosophy</h2>
 
 <div align="center">
 
-<h3>Don't just build models. Build systems.</h3>
+<h3>Don't just build models. Build intelligent systems.</h3>
 
 <p>
 I believe meaningful AI engineering combines intelligent algorithms,
 reliable software architecture, high-quality data and exceptional user experience.
 </p>
 
-<img src="https://img.shields.io/badge/Intelligence-FF69B4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Engineering-EF93C4?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Innovation-D957A0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Real_World_Impact-161B22?style=for-the-badge"/>
+<br/>
+
+<img src="https://img.shields.io/badge/Intelligence-1D4ED8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Engineering-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Innovation-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Real_World_Impact-0F172A?style=for-the-badge"/>
 
 </div>
 
@@ -700,39 +969,45 @@ reliable software architecture, high-quality data and exceptional user experienc
 
 <div align="center">
 
-I'm always interested in collaborating on Artificial Intelligence,
-Machine Learning, Generative AI, research and innovative software projects.
+I am interested in collaborating on artificial intelligence, machine learning,
+generative AI, research, open-source development and innovative software projects.
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/aravinthan-arrathikasarma/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect_With_Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/arrathikan">
-  <img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://github.com/arrathikan?tab=repositories">
-  <img src="https://img.shields.io/badge/Portfolio-Explore_Projects-EF93C4?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Portfolio-Explore_Projects-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Open_to-AI%2FML_Engineering_Opportunities-0284C7?style=for-the-badge"/>
 
 </div>
 
-<!--
-Additional social badges can be added when their real URLs
-are available. No unverified social media links are included.
--->
-
 ---
 
-<!-- ==================== CLOSING ==================== -->
+<!-- ==================== FOOTER ==================== -->
 
 <div align="center">
 
 <h2>Learn. Build. Experiment. Deploy.</h2>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=FF69B4&center=true&vCenter=true&width=650&height=50&lines=Thanks+for+visiting+my+profile!;Let's+build+something+intelligent.;Always+learning.+Always+building.;Engineering+the+future+with+AI." alt="Closing Animation"/>
+<i>Engineering the future through artificial intelligence.</i>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&height=50&lines=Thanks+for+visiting+my+profile!;Always+learning.+Always+building.;Let's+engineer+the+future+with+AI."/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3500&pause=1000&color=2563EB&center=true&vCenter=true&width=650&height=50&lines=Thanks+for+visiting+my+profile!;Always+learning.+Always+building.;Let's+engineer+the+future+with+AI." alt="Closing Animation"/>
+</picture>
 
 <br/>
 
@@ -740,19 +1015,37 @@ are available. No unverified social media links are included.
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,50:EF93C4,100:FF69B4&height=140&section=footer"/>
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=140&section=footer" alt="Footer"/>
-</picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:2563EB,100:38BDF8&height=150&section=footer" alt="Blue Waving Footer"/>
 
 </div>
 
 <!--
-Profile README customized using the existing profile and shared project details.
 
-No personal-information placeholders remain.
-Unverified social links have been omitted.
-Ongoing and planned project capabilities are identified separately.
-External SVG services and repository links have not been live-tested.
-The optional contribution snake requires the GitHub Action described above.
+PROFILE CONFIGURATION
+
+Name: Aravinthan Arrathikasarma
+GitHub: arrathikan
+Theme: Royal Blue + Cyan + Navy
+
+Design:
+- Professional animated header
+- Responsive light and dark typing animations
+- Two-column featured project layout
+- All 12 projects
+- Categorized technology stack
+- Detailed AI engineering and research interests
+- Alternative GitHub statistics cards
+- Contribution activity graph and calendar
+- Optional contribution snake
+- Professional engineering workflow
+- Blue capsule footer
+
+Notes:
+- Planned and ongoing project capabilities are identified separately.
+- Unconfirmed repository URLs and social media links are omitted.
+- External statistics services have not been live-tested.
+- If statistics remain unavailable, generate and host SVG cards
+  directly in the profile repository using GitHub Actions.
+- The contribution snake requires the optional workflow setup.
+
 -->
